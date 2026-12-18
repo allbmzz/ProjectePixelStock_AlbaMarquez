@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @section('content')
-    <h1 class="h3">Empleats</h1>
+    <h1 class="h3">Productes</h1>
 
     <table class="table table-striped bg-white">
         <thead>

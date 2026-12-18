@@ -13,4 +13,13 @@ class ProducteController extends Controller
 
         return view('productes.index', compact('productes'));
     }
+
+    public function perPlataforma($plataforma)
+    {
+        $productes = Producte::where('plataforma', $plataforma)
+            ->orderBy('nom')
+            ->get();
+
+        return view('productes.index', compact('productes'));
+    }
 }
