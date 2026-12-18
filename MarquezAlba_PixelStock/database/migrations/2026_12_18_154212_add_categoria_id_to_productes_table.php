@@ -22,7 +22,8 @@ return new class extends Migration
     public function down(): void
     {
         Schema::table('productes', function (Blueprint $table) {
-            $table->foreignId('categoria_id')->nullable()->constrained('categories');
+            $table->dropForeign(['categoria_id']);
+            $table->dropColumn('categoria_id');
         });
     }
 };

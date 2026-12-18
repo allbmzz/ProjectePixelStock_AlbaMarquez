@@ -9,7 +9,7 @@ use Illuminate\Database\Eloquent\Relations\HasMany;
 
 class Categoria extends Model
 {
-    protected $table = 'oficines';
+    protected $table = 'categories';
 
     protected $fillable = ['nom'];
 
