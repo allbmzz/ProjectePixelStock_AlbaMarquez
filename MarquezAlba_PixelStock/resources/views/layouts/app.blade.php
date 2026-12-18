@@ -25,6 +25,9 @@
                 @if (Route::has('productes.index'))
                     <li class="nav-item"><a class="nav-link" href="{{ route('productes.index') }}">Productes</a></li>
                 @endif
+                @if (Route::has('categories.index'))
+                    <li class="nav-item"><a class="nav-link" href="{{ route('categories.index') }}">Categories</a></li>
+                @endif
             </ul>
 
             {{-- LOGIN / USUARI (igual que el layout de laravel/ui) --}}
@@ -36,6 +39,7 @@
                     @if (Route::has('register'))
                         <li class="nav-item"><a class="nav-link" href="{{ route('register') }}">Registrar-se</a></li>
                     @endif
+
                 @else
                     <li class="nav-item dropdown">
                         <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
@@ -49,6 +53,7 @@
                             <form id="logout-form" action="{{ route('logout') }}" method="POST" class="d-none">
                                 @csrf
                             </form>
+
                         </div>
                     </li>
                 @endguest
