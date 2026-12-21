@@ -14,7 +14,5 @@ class CategoriaController extends Controller
         return view('categories.index', compact('categories'));
     }
 
-    public function perCategories(Request $request){
-        // ME HE QUEDADO AQUI 18/12/2026
-    }
+
 }
